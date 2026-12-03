@@ -6,7 +6,7 @@ week of meals and groceries around three inputs: **what you have → what you wa
 
 ## Stack
 
-**Next.js 15 (App Router) + React 19 + TypeScript + Tailwind CSS 3**, deployed to
+**Next.js 16 (App Router) + React 19 + TypeScript + Tailwind CSS 3**, deployed to
 Cloudflare Workers via `@opennextjs/cloudflare`. This repo used to be a static
 HTML/CSS/vanilla-JS site (no bundler, no `package.json`); it has since been
 rebuilt on the framework above. Motion is `motion` (the Framer Motion
@@ -39,6 +39,7 @@ worker/waitlist-do/
 npm install
 npm run dev       # next dev, with the OpenNext Cloudflare dev shim initialized
 npm run build      # next build
+npm run typecheck  # check TypeScript without emitting files
 npm run preview    # opennextjs-cloudflare build + preview (runs in workerd)
 npm run deploy     # opennextjs-cloudflare build + wrangler deploy
 npm run deploy:waitlist-do  # deploy the waitlist counter's own Worker (see below)
