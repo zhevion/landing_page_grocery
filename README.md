@@ -48,6 +48,11 @@ npm run deploy:waitlist-do  # deploy the waitlist counter's own Worker (see belo
 `postinstall` runs `cf-typegen` automatically (regenerates `cloudflare-env.d.ts` from
 `wrangler.jsonc`'s bindings), so `env.WAITLIST` etc. typecheck without a manual step.
 
+Next.js is pinned to **16.4.6** because 16.5.0 builds successfully but returns 500
+on Workers with OpenNext 1.20.19 ([upstream issue #1530](https://github.com/opennextjs/opennextjs-cloudflare/issues/1530)).
+Before upgrading, run `npm run preview` and check `/` and `/feedback` in the
+Workers runtime; a successful build alone does not catch this incompatibility.
+
 ## Page structure
 
 Rendered in `app/page.tsx`, in this order:
