@@ -36,7 +36,7 @@ export const CONTACT = {
  */
 export const STORE = {
   /** Public listing only. e.g. "https://play.google.com/store/apps/details?id=com.zhevion.zebite" */
-  play: "",
+  play: "https://play.google.com/store/apps/details?id=com.zhevion.zebite&pcampaignid=web_share",
   /** e.g. "https://apps.apple.com/app/id0000000000" */
   ios: "",
 };
